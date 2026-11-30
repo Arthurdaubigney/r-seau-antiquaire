@@ -5,34 +5,34 @@ import Cta from '../../components/Cta.astro';
 import { EXPERTISES } from '../../config/site';
 
 const sections = [
-  { id: 'mobilier', photos: ['f133826381', 'px3771839'], intro: "Du cabinet Louis XIV à la commode Napoléon III, le mobilier se lit dans ses bois, ses assemblages et ses bronzes. Nos experts distinguent l’époque, l’atelier et les restaurations.",
+  { id: 'mobilier', h2: 'Expertise et estimation de mobilier ancien', photos: ['f133826381', 'px3771839'], intro: "Du cabinet Louis XIV à la commode Napoléon III, le mobilier se lit dans ses bois, ses assemblages et ses bronzes. Nos experts distinguent l’époque, l’atelier et les restaurations.",
     items: ['Commodes, secrétaires, bureaux, cabinets', 'Sièges : fauteuils, bergères, chaises', 'Bronzes d’ameublement, marqueterie, vernis', 'Ensembles de salon et de salle à manger'] },
-  { id: 'fourrure', photos: ['f38776155'], intro: "Vison, astrakan, loutre, renard : l’expert juge la peau, la coupe, la doublure et la griffe. Il vérifie aussi l’origine de la pièce et la réglementation qui s’applique à la vente de certaines espèces.",
-    items: ['Manteaux, étoles, manchons et cols anciens', 'Fourrures de couture et pièces de maisons réputées', 'Doublures, étiquettes, griffes et monogrammes', 'État des peaux, restauration et conservation'] },
-  { id: 'ceramique', photos: ['f60177225'], intro: "Porcelaine tendre, faïence fine, céladon : les marques, les pâtes et les décors permettent de remonter jusqu’à la manufacture et à la période.",
+  { id: 'fourrure', h2: 'Estimation de manteaux de fourrure anciens', photos: ['f38776155'], intro: "Vison, astrakan, loutre, renard : l’expert juge la peau, la coupe, la doublure et la griffe. Il vérifie aussi l’origine de la pièce et la réglementation qui s’applique à la vente de certaines espèces.",
+    items: ['Manteaux, étoles, manchons et cols anciens', 'Fourrures de couture et pièces de couturiers réputés', 'Doublures, étiquettes, griffes et monogrammes', 'État des peaux, restauration et conservation'] },
+  { id: 'ceramique', h2: 'Expertise de céramique et de porcelaine', photos: ['f60177225'], intro: "Porcelaine tendre, faïence fine, céladon : les marques, les pâtes et les décors permettent de remonter jusqu’à la manufacture et à la période.",
     items: ['Porcelaines françaises et européennes', 'Faïences régionales', 'Céramiques d’Asie : céladons, bleu et blanc', 'Vases, garnitures de cheminée, services'] },
-  { id: 'horlogerie', photos: ['f84517055'], intro: "Un mouvement signé, un cadran émaillé, un cabinet sculpté : l’horlogerie demande d’examiner la mécanique autant que le décor.",
+  { id: 'horlogerie', h2: 'Expertise de pendules et d’horlogerie ancienne', photos: ['f84517055'], intro: "Un mouvement signé, un cadran émaillé, un cabinet sculpté : l’horlogerie demande d’examiner la mécanique autant que le décor.",
     items: ['Pendules de cheminée et de table', 'Cartels et horloges comtoises', 'Montres de gousset et pendulettes', 'Mouvements, échappements, signatures'] },
-  { id: 'argenterie', photos: ['f30935634'], intro: "Poinçons, titres, orfèvres : l’argenterie se vérifie au poinçon. Les services en porcelaine et en métal argenté demandent la même attention.",
+  { id: 'argenterie', h2: 'Expertise d’argenterie et d’arts de la table', photos: ['f30935634'], intro: "Poinçons, titres, orfèvres : l’argenterie se vérifie au poinçon. Les services en porcelaine et en métal argenté demandent la même attention.",
     items: ['Orfèvrerie en argent massif', 'Métal argenté, couverts, plateaux', 'Services à thé et à café', 'Verrerie, cristal, arts de la table'] },
-  { id: 'livres', photos: ['f67001337'], intro: "Reliures, éditions originales, bibliothèques de famille : le libraire ancien regarde l’état, la complétude et la provenance de chaque volume.",
+  { id: 'livres', h2: 'Expertise de livres anciens et de manuscrits', photos: ['f67001337'], intro: "Reliures, éditions originales, bibliothèques de famille : le libraire ancien regarde l’état, la complétude et la provenance de chaque volume.",
     items: ['Éditions originales et livres illustrés', 'Reliures de cuir et reliures d’éditeur', 'Manuscrits, correspondances, documents', 'Bibliothèques entières, inventaire et prisée'] },
-  { id: 'bijoux', photos: ['f154936376'], intro: "Pierres, émaux, montures : le joaillier identifie les matières, date la pièce et reconnaît les travaux d’atelier.",
+  { id: 'bijoux', h2: 'Estimation de bijoux anciens', photos: ['f154936376'], intro: "Pierres, émaux, montures : le joaillier identifie les matières, date la pièce et reconnaît les travaux d’atelier.",
     items: ['Bagues, bracelets, broches, pendentifs', 'Joaillerie ancienne et bijoux d’époque', 'Camées, intailles, émaux', 'Parures de famille et successions'] },
-  { id: 'sculpture', photos: ['f112299758', 'px11488549'], intro: "Marbres antiques, bronzes d’édition, terres cuites : l’expert regarde la matière, la patine et la facture avant de se prononcer sur l’attribution.",
+  { id: 'sculpture', h2: 'Expertise de sculptures et de statuaire', photos: ['f112299758', 'px11488549'], intro: "Marbres antiques, bronzes d’édition, terres cuites : l’expert regarde la matière, la patine et la facture avant de se prononcer sur l’attribution.",
     items: ['Marbres et pierres sculptées', 'Bronzes, fontes d’édition, patines', 'Terres cuites et plâtres d’atelier', 'Statuaire de jardin et décors architecturaux'] },
 ];
 const byId = Object.fromEntries(EXPERTISES.map((e) => [e.id, e]));
 ---
 <Base
-  title="Expertises — Mobilier, sculpture, céramique, horlogerie"
-  description="Les huit domaines d'expertise du Réseau Antiquaires : mobilier, sculpture, céramique, horlogerie, argenterie, livres, bijoux et fourrures."
+  title="Expertise antiquaire : mobilier, fourrures, bijoux anciens"
+  description="Expertise antiquaire en huit domaines : mobilier ancien, fourrures, céramique, horlogerie, argenterie, livres, bijoux anciens et sculpture. Avis écrit."
   crumbs={[{ name: 'Expertises', path: '/expertises/' }]}
 >
   <section class="page-hero" data-enter>
     <div class="wrap">
       <span class="eyebrow" style="--i:0">Expertises</span>
-      <h1 style="--i:1">Huit domaines d’expertise pour objets d’art et mobilier ancien</h1>
+      <h1 style="--i:1">Expertise antiquaire : huit domaines pour objets d’art et mobilier ancien</h1>
       <p class="lede" style="--i:2">Chaque domaine a ses experts. Vous trouvez ci-dessous ce que nous examinons, estimons et achetons.</p>
     </div>
   </section>
@@ -47,7 +47,7 @@ const byId = Object.fromEntries(EXPERTISES.map((e) => [e.id, e]));
           <div class={`split `}>
             <div class="stack">
               <span class="eyebrow">{String(i + 1).padStart(2, '0')} / 08</span>
-              <h2 id={`h-${s.id}`}>{e.name}</h2>
+              <h2 id={`h-${s.id}`}>{s.h2}</h2>
               <p class="lede">{s.intro}</p>
               <h3 style="font-size:1.15rem;font-family:var(--font-body);font-weight:600;letter-spacing:0">Ce que nous examinons</h3>
               <ul class="ticks">{s.items.map((it) => <li>{it}</li>)}</ul>

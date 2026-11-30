@@ -18,7 +18,7 @@ export const organizationGraph = {
       name: SITE.name,
       alternateName: `${SITE.name} — ${SITE.tagline}`,
       description:
-        "Groupement d'antiquaires et d'experts d'art indépendants : estimation, expertise et achat d'objets d'art et de mobilier ancien.",
+        "Experts antiquaires : expertise, estimation et rachat d'antiquités, d'objets d'art et de mobilier ancien.",
       url: SITE.url,
       logo: `${SITE.url}/favicon.svg`,
       image: `${SITE.url}/og.jpg`,

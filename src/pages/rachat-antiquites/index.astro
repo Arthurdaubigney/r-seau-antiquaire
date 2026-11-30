@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import Cta from '../../components/Cta.astro';
+---
+<Base
+  title="Rachat d’antiquités et d’objets d’art | Réseau Antiquaires"
+  description="Vendez vos antiquités, meubles anciens, bijoux ou fourrures : un expert antiquaire estime l’objet puis vous fait une offre de rachat ferme."
+  crumbs={[{ name: 'Rachat d’antiquités', path: '/rachat-antiquites/' }]}
+>
+  <section class="page-hero" data-enter>
+    <div class="wrap">
+      <div class="split split--wide-text" style="align-items:end">
+        <div>
+          <span class="eyebrow" style="--i:0">Rachat</span>
+          <h1 style="--i:1">Rachat d’antiquités, de meubles anciens et d’objets d’art</h1>
+          <p class="lede" style="--i:2">Vous souhaitez vendre ? Un expert antiquaire examine l’objet, vous remet un avis écrit puis, s’il l’intéresse, une offre de rachat ferme.</p>
+          <div class="actions" style="--i:3"><Cta label="Proposer un objet" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap"><Photo name="f30090125" frame="panorama" eager sizes="100vw" position="50% 50%" /></div>
+  </section>
+
+  <section class="section" aria-labelledby="a">
+    <div class="wrap">
+      <div class="split split--wide-text" style="align-items:start">
+        <div class="head" style="margin-bottom:0"><span class="eyebrow">Ce que nous rachetons</span><h2 id="a">Quelles antiquités peut-on vendre au réseau ?</h2></div>
+        <div class="stack"><p>Mobilier ancien, pendules, bijoux anciens, argenterie, porcelaines, livres, sculptures et manteaux de fourrure anciens : le réseau rachète les pièces qui entrent dans les spécialités de ses experts.</p><p>Chaque offre repose sur une expertise : l’objet est identifié, daté et comparé à des ventes récentes avant que le prix ne soit proposé.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--deep on-deep" aria-labelledby="b">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Le déroulé</span><h2 id="b">Vendre ses antiquités en trois étapes</h2></div>
+      <ol class="steps steps--cols" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"><li><div><h3>Vous envoyez des photographies</h3><p>Plusieurs angles, les dimensions, les marques visibles. L’expert répond par écrit.</p></div></li><li><div><h3>L’expert estime et propose</h3><p>Avis écrit, fourchette de prix, puis offre de rachat ferme si l’objet l’intéresse.</p></div></li><li><div><h3>Vous décidez</h3><p>Vous comparez l’offre à l’estimation, sans frais ni obligation. Retrait à domicile pour les pièces volumineuses.</p></div></li></ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="c">
+    <div class="wrap">
+      <div class="split split--wide-text">
+        <div class="head" style="margin-bottom:0"><h2 id="c">Une antiquité à vendre ?</h2><p class="lede">Décrivez-la en quelques lignes et joignez des photographies : un expert antiquaire vous répond.</p></div>
+        <div class="actions" style="margin-top:0"><Cta label="Proposer un objet" /><Cta label="Voir l’estimation" href="/estimation/" variant="ghost" /></div>
+      </div>
+    </div>
+  </section>
+</Base>

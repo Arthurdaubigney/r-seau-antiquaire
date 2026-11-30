@@ -1,0 +1,52 @@
+---
+import Base from '../../layouts/Base.astro';
+import Photo from '../../components/Photo.astro';
+import Cta from '../../components/Cta.astro';
+---
+<Base
+  title="Estimation de succession : antiquités et meubles | Réseau"
+  description="Succession, héritage, vide-maison : un expert antiquaire estime meubles anciens, bijoux, fourrures et objets d’art, avec discrétion et avis écrit."
+  crumbs={[{ name: 'Estimation de succession', path: '/estimation-succession/' }]}
+>
+  <section class="page-hero" data-enter>
+    <div class="wrap">
+      <div class="split split--wide-text" style="align-items:end">
+        <div>
+          <span class="eyebrow" style="--i:0">Succession</span>
+          <h1 style="--i:1">Estimation de succession : meubles anciens, bijoux et objets d’art</h1>
+          <p class="lede" style="--i:2">Un héritage, une maison à vider, une collection à répartir : un expert antiquaire inventorie et estime les objets de valeur, avec discrétion.</p>
+          <div class="actions" style="--i:3"><Cta label="Demander une estimation" /></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap"><Photo name="f15094844" frame="panorama" eager sizes="100vw" position="50% 50%" /></div>
+  </section>
+
+  <section class="section" aria-labelledby="a">
+    <div class="wrap">
+      <div class="split split--wide-text" style="align-items:start">
+        <div class="head" style="margin-bottom:0"><span class="eyebrow">Pourquoi la faire estimer</span><h2 id="a">Estimer les objets d’une succession avant de les répartir</h2></div>
+        <div class="stack"><p>Un partage équitable suppose de connaître la valeur de ce que l’on hérite. Meubles, bijoux, pendules, argenterie ou manteaux de fourrure : chaque pièce est identifiée et chiffrée dans un document unique.</p><p>L’expert peut se déplacer sur place, inventorier l’ensemble et distinguer ce qui mérite une expertise détaillée de ce qui n’en demande pas.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--deep on-deep" aria-labelledby="b">
+    <div class="wrap">
+      <div class="head"><span class="eyebrow">Notre méthode</span><h2 id="b">Une estimation de succession en trois temps</h2></div>
+      <ol class="steps steps--cols" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))"><li><div><h3>Inventaire</h3><p>L’expert répertorie les pièces de valeur, sur photographies ou sur place.</p></div></li><li><div><h3>Estimation écrite</h3><p>Chaque objet reçoit une description, une datation et une fourchette de valeur.</p></div></li><li><div><h3>Orientation</h3><p>Conserver, partager, vendre ou confier au réseau : vous choisissez, l’expert conseille.</p></div></li></ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="c">
+    <div class="wrap">
+      <div class="split split--wide-text">
+        <div class="head" style="margin-bottom:0"><h2 id="c">Une succession à estimer ?</h2><p class="lede">Parlez-nous de la maison et des objets : un expert antiquaire vous répond avec discrétion.</p></div>
+        <div class="actions" style="margin-top:0"><Cta label="Demander une estimation" /><Cta label="Voir l’estimation" href="/estimation/" variant="ghost" /></div>
+      </div>
+    </div>
+  </section>
+</Base>

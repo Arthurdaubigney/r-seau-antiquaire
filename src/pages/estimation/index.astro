@@ -8,6 +8,9 @@ import { SITE } from '../../config/site';
 const faq = [
   { q: 'Combien coûte une estimation ?', a: "La première estimation sur photographies est gratuite et sans engagement. Une expertise écrite détaillée ou un déplacement peuvent être facturés : l'expert vous l'indique avant tout engagement." },
   { q: 'Quels objets estimez-vous ?', a: "Mobilier ancien, sculptures, céramiques et porcelaines, pendules et horloges, argenterie, livres et manuscrits, bijoux anciens, ainsi que des ensembles issus de successions." },
+  { q: 'Comment connaître la valeur d’un meuble ancien ?', a: "La valeur dépend de l'époque, de l'ébénisterie, des bronzes, de l'état et de la provenance. Envoyez des photographies de l'ensemble et des détails : un expert antiquaire identifie le meuble et vous remet une fourchette de prix argumentée." },
+  { q: 'Pouvez-vous estimer un manteau de fourrure ancien ?', a: "Oui. L'expert examine la peau, la coupe, la doublure et la griffe, vérifie l'origine de la pièce et vous indique si elle peut être vendue, en tenant compte de la réglementation applicable à certaines espèces." },
+  { q: 'Faites-vous du rachat d’antiquités ?', a: "Oui. Lorsqu'un objet intéresse un expert du réseau, il peut vous faire une offre de rachat ferme, que vous comparez à la fourchette de l'avis écrit." },
   { q: 'Que faut-il joindre à ma demande ?', a: "Des photographies nettes sous plusieurs angles, les dimensions, les marques ou signatures visibles, l'état général et, si vous les avez, l'origine de l'objet et d'éventuels documents." },
   { q: 'Combien de temps faut-il attendre ?', a: "Un référent lit votre demande et la confie à un expert. La réponse écrite arrive en général dans les jours qui suivent, plus longtemps si l'objet demande des recherches." },
   { q: 'Dois-je vendre après l’estimation ?', a: "Non. L'estimation ne vous engage à rien. Vous pouvez conserver l'objet, le vendre par vos propres moyens ou le proposer au réseau." },
@@ -27,8 +30,8 @@ const serviceLd = {
 };
 ---
 <Base
-  title="Estimation d'objets d'art et de mobilier ancien | Réseau"
-  description="Faites estimer vos antiquités, mobilier ancien ou objets d'art par un expert du Réseau Antiquaires : avis écrit, prix expliqué, sans engagement."
+  title="Estimation d’antiquités et de meubles anciens | Réseau"
+  description="Estimation d’antiquités, de meubles anciens, de bijoux et de fourrures par un expert antiquaire : avis écrit, prix expliqué, sans engagement."
   jsonLd={[faqLd, serviceLd]}
   crumbs={[{ name: 'Estimation', path: '/estimation/' }]}
 >
@@ -37,8 +40,8 @@ const serviceLd = {
       <div class="split split--wide-text" style="align-items:end">
         <div>
           <span class="eyebrow" style="--i:0">Estimation, expertise, achat</span>
-          <h1 style="--i:1">Estimation d’objets d’art et de mobilier ancien</h1>
-          <p class="lede" style="--i:2">Décrivez votre objet, joignez des photographies : un expert du réseau vous remet un avis écrit, clair et motivé.</p>
+          <h1 style="--i:1">Estimation d’antiquités, de meubles anciens et d’objets d’art</h1>
+          <p class="lede" style="--i:2">Décrivez votre objet, joignez des photographies : un expert antiquaire du réseau vous remet un avis écrit, clair et motivé.</p>
           <div class="actions" style="--i:3"><Cta label="Demander une estimation" /></div>
         </div>
       </div>
@@ -59,7 +62,7 @@ const serviceLd = {
         </div>
         <ol class="steps">
           <li><div><h3>Vous décrivez l’objet</h3><p>Photographies, dimensions, marques, provenance. Un quart d’heure suffit.</p></div></li>
-          <li><div><h3>Un expert est désigné</h3><p>Le référent du réseau confie le dossier à la maison dont la spécialité correspond, au plus proche de chez vous.</p></div></li>
+          <li><div><h3>Un expert est désigné</h3><p>Le référent du réseau confie le dossier à l’expert antiquaire dont la spécialité correspond, au plus proche de chez vous.</p></div></li>
           <li><div><h3>Vous recevez l’avis écrit</h3><p>Identification, datation, état, références comparables et fourchette de valeur. En cas d’enjeu, un second expert relit.</p></div></li>
           <li><div><h3>Vous décidez</h3><p>Conserver, vendre ou proposer l’objet au réseau, qui peut faire une offre d’achat ferme.</p></div></li>
         </ol>
@@ -73,7 +76,7 @@ const serviceLd = {
         <div class="stack">
           <span class="eyebrow">Vendre au réseau</span>
           <h2 id="achat">Une offre d’achat, sans intermédiaire</h2>
-          <p class="lede">Lorsque l’objet intéresse une maison du réseau, elle peut vous faire une offre d’achat. Vous comparez l’offre à la fourchette de l’avis écrit.</p>
+          <p class="lede">Lorsque l’objet intéresse un expert du réseau, il peut vous faire une offre d’achat. Vous comparez l’offre à la fourchette de l’avis écrit.</p>
           <ul class="ticks" style="--line:rgba(243,236,220,.2)">
             <li>Offre ferme, détaillée, valable un temps déterminé.</li>
             <li>Retrait de l’objet à domicile pour les pièces volumineuses.</li>
@@ -82,6 +85,27 @@ const serviceLd = {
         </div>
         <Photo name="px7518963" frame="wide" />
       </div>
+    </div>
+  </section>
+
+  <section class="section section--surface" aria-labelledby="objets">
+    <div class="wrap">
+      <div class="head">
+        <span class="eyebrow">Ce que nous estimons</span>
+        <h2 id="objets">Quels objets faire estimer par un expert antiquaire ?</h2>
+        <p class="lede">Des pièces isolées aux collections entières : voici les objets que les experts du réseau estiment le plus souvent.</p>
+      </div>
+      <ul class="grid grid--4 ticks">
+        <li><a class="link" href="/expertises/#mobilier">Meubles anciens, commodes, secrétaires</a></li>
+        <li><a class="link" href="/expertises/#fourrure">Manteaux de fourrure anciens</a></li>
+        <li><a class="link" href="/expertises/#bijoux">Bijoux anciens, bagues, bracelets</a></li>
+        <li><a class="link" href="/expertises/#horlogerie">Pendules, montres, horloges</a></li>
+        <li><a class="link" href="/expertises/#ceramique">Porcelaines, faïences, vases</a></li>
+        <li><a class="link" href="/expertises/#argenterie">Argenterie, services, couverts</a></li>
+        <li><a class="link" href="/expertises/#livres">Livres anciens, manuscrits</a></li>
+        <li><a class="link" href="/expertises/#sculpture">Sculptures, bronzes, marbres</a></li>
+      </ul>
+      <p style="margin-top:var(--s5)" class="muted">Vous vendez ? <a class="link" href="/rachat-antiquites/">Rachat d’antiquités</a> · Une succession ? <a class="link" href="/estimation-succession/">Estimation de succession</a></p>
     </div>
   </section>
 
